@@ -1,3 +1,5 @@
+> Moved to [piggygang/applications](https://github.com/piggygang/applications) → [`apps/alpha-art`](https://github.com/piggygang/applications/tree/main/apps/alpha-art)
+
 # alpha.art
 
 The coming-soon page for [alpha.art](https://alpha.art) — the Solana NFT
